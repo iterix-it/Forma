@@ -66,6 +66,8 @@
 
 [![Forma Banner][product-screenshot]](https://github.com/iterix-it/Forma)
 
+<img src="images/screenshot.png" alt="Forma showing a Markdown document" width="720">
+
 Forma is a minimal native macOS viewer for opening and reading different kinds of content through Apple frameworks. It is built as a Swift Package Manager application using Swift and SwiftUI, with native viewers for common formats:
 
 - PDF files through PDFKit
