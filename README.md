@@ -6,6 +6,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
+[![MIT License][license-shield]][license-url]
 
 <!-- PROJECT LOGO -->
 <br />
@@ -222,7 +223,7 @@ Contributions are welcome. If you have a suggestion or bug fix, fork the reposit
 <!-- LICENSE -->
 ## License
 
-No license file is currently included in this repository.
+Distributed under the MIT License. See `LICENSE` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -252,6 +253,8 @@ No license file is currently included in this repository.
 [stars-url]: https://github.com/iterix-it/Forma/stargazers
 [issues-shield]: https://img.shields.io/github/issues/iterix-it/Forma.svg?style=for-the-badge
 [issues-url]: https://github.com/iterix-it/Forma/issues
+[license-shield]: https://img.shields.io/github/license/iterix-it/Forma.svg?style=for-the-badge
+[license-url]: https://github.com/iterix-it/Forma/blob/main/LICENSE
 [product-screenshot]: Assets/Marketing/FormaBanner.jpg
 [Swift-badge]: https://img.shields.io/badge/Swift_6-F05138?style=for-the-badge&logo=swift&logoColor=white
 [Swift-url]: https://www.swift.org/
