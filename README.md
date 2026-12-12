@@ -10,7 +10,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/skfallin/Forma">
+  <a href="https://github.com/iterix-it/Forma">
     <img src="Assets/icon.png" alt="Forma Logo" width="80" height="80">
   </a>
 
@@ -22,9 +22,9 @@
     <a href="#usage"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/skfallin/Forma/issues/new?labels=bug">Report Bug</a>
+    <a href="https://github.com/iterix-it/Forma/issues/new?labels=bug">Report Bug</a>
     &middot;
-    <a href="https://github.com/skfallin/Forma/issues/new?labels=enhancement">Request Feature</a>
+    <a href="https://github.com/iterix-it/Forma/issues/new?labels=enhancement">Request Feature</a>
   </p>
 </div>
 
@@ -63,7 +63,7 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![Forma Banner][product-screenshot]](https://github.com/skfallin/Forma)
+[![Forma Banner][product-screenshot]](https://github.com/iterix-it/Forma)
 
 Forma is a minimal native macOS viewer for opening and reading different kinds of content through Apple frameworks. It is built as a Swift Package Manager application using Swift and SwiftUI, with native viewers for common formats:
 
@@ -112,11 +112,11 @@ Forma is a Swift Package Manager macOS app. Follow the steps below to build, pac
 
 ### Installation
 
-To just use the app, download the latest DMG from [GitHub Releases](https://github.com/skfallin/Forma/releases/latest). To build from source:
+To just use the app, download the latest DMG from [GitHub Releases](https://github.com/iterix-it/Forma/releases/latest). To build from source:
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/skfallin/Forma.git
+   git clone https://github.com/iterix-it/Forma.git
    cd Forma
    ```
 2. Build the Swift package:
@@ -196,7 +196,7 @@ For release history and recent changes, see [CHANGELOG.md](CHANGELOG.md).
 - [ ] Additional CSV dialects (such as semicolon delimiters) and headerless mode
 - [ ] Expanded Markdown rendering (tables and inline images)
 
-See the [open issues](https://github.com/skfallin/Forma/issues) for a full list of proposed features and known issues.
+See the [open issues](https://github.com/iterix-it/Forma/issues) for a full list of proposed features and known issues.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -215,8 +215,8 @@ Contributions are welcome. If you have a suggestion or bug fix, fork the reposit
 
 ### Top contributors:
 
-<a href="https://github.com/skfallin/Forma/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=skfallin/Forma" alt="contrib.rocks image" />
+<a href="https://github.com/iterix-it/Forma/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=iterix-it/Forma" alt="contrib.rocks image" />
 </a>
 
 <!-- LICENSE -->
@@ -231,7 +231,7 @@ No license file is currently included in this repository.
 
 - GitHub: [skfallin](https://github.com/skfallin)
 - Website: [torinz.it](https://torinz.it)
-- Project Link: [https://github.com/skfallin/Forma](https://github.com/skfallin/Forma)
+- Project Link: [https://github.com/iterix-it/Forma](https://github.com/iterix-it/Forma)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -244,14 +244,14 @@ No license file is currently included in this repository.
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
-[contributors-shield]: https://img.shields.io/github/contributors/skfallin/Forma.svg?style=for-the-badge
-[contributors-url]: https://github.com/skfallin/Forma/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/skfallin/Forma.svg?style=for-the-badge
-[forks-url]: https://github.com/skfallin/Forma/network/members
-[stars-shield]: https://img.shields.io/github/stars/skfallin/Forma.svg?style=for-the-badge
-[stars-url]: https://github.com/skfallin/Forma/stargazers
-[issues-shield]: https://img.shields.io/github/issues/skfallin/Forma.svg?style=for-the-badge
-[issues-url]: https://github.com/skfallin/Forma/issues
+[contributors-shield]: https://img.shields.io/github/contributors/iterix-it/Forma.svg?style=for-the-badge
+[contributors-url]: https://github.com/iterix-it/Forma/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/iterix-it/Forma.svg?style=for-the-badge
+[forks-url]: https://github.com/iterix-it/Forma/network/members
+[stars-shield]: https://img.shields.io/github/stars/iterix-it/Forma.svg?style=for-the-badge
+[stars-url]: https://github.com/iterix-it/Forma/stargazers
+[issues-shield]: https://img.shields.io/github/issues/iterix-it/Forma.svg?style=for-the-badge
+[issues-url]: https://github.com/iterix-it/Forma/issues
 [product-screenshot]: Assets/Marketing/FormaBanner.jpg
 [Swift-badge]: https://img.shields.io/badge/Swift_6-F05138?style=for-the-badge&logo=swift&logoColor=white
 [Swift-url]: https://www.swift.org/
